@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="App/favicon.dashboard.32.png" type="image/x-icon">
+    <title>Dashboard | Loja Online</title>
+    <link rel="stylesheet" href="/static/Styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Painel Administrativo</p>
+                <h1>Dashboard da Loja</h1>
+            </div>
+            <div class="search-box">
+                <input id="searchInput" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+                <button type="button">Buscar</button>
+            </div>
+        </header>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <strong id="totalProducts">0</strong>
+                <span>Produtos</span>
+            </article>
+            <article class="stat-card">
+                <strong id="lowStockCount">0</strong>
+                <span>Estoque baixo</span>
+            </article>
+            <article class="stat-card">
+                <strong id="totalCategories">0</strong>
+                <span>Categorias</span>
+            </article>
+            <article class="stat-card">
+                <strong id="bestSeller">-</strong>
+                <span>Mais vendido</span>
+            </article>
+        </section>
+
+        <main class="dashboard-grid">
+            <section class="panel">
+                <div class="panel-header">
+                    <h2>Visão geral dos produtos</h2>
+                    <p>Explore os principais itens e verifique o status do estoque.</p>
+                </div>
+                <div id="productsGrid" class="products-grid"></div>
+            </section>
+
+            <aside class="sidebar">
+                <div class="sidebar-card">
+                    <h3>Resumo</h3>
+                    <p>Use a busca para filtrar produtos por nome ou categoria. Os cards mostram estoque e preço instantaneamente.</p>
+                </div>
+                <div class="sidebar-card sidebar-insight">
+                    <h3>Dica de UI</h3>
+                    <p>Adicione gráficos de desempenho e filtros de categoria para tornar o dashboard ainda mais completo.</p>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!---Javascript Connection-->
+    <script src="/static/App.js" defer></script>
+</body>
+</html>
